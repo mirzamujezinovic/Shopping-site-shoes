@@ -1,0 +1,61 @@
+.pagination {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+/* osnovno dugme */
+.pagination-btn {
+  min-width: 42px;
+  height: 42px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border: 1px solid #003366;
+  background: transparent;
+  color: #003366;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+  font-size: 1rem;
+
+  transition: all 0.2s ease;
+}
+
+/* hover */
+.pagination-btn:hover {
+  background: rgba(0, 51, 102, 0.1);
+  transform: translateY(-1px);
+}
+
+/* ACTIVE — sada je jasno vidljiv broj */
+.pagination-btn.active {
+  background: #003366;
+  color: #ffffff;
+  font-weight: bold;
+  transform: scale(1.1);
+}
+
+/* strelice */
+.pagination-strelica {
+  font-size: 1.3rem;
+  color: #003366;
+}
+
+/* disabled */
+.pagination-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* fokus uklonjen */
+.pagination-btn:focus {
+  outline: none;
+}
